@@ -1,0 +1,5 @@
+* Software : [Arduino IDE](https://www.arduino.cc/en/software)
+* Hardware : Solidworks (can be viewed with [eDrawings](https://www.solidworks.fr/sw/support/edrawings/e2_downloadcheck.htm))
+* Wiring : [Fritzing](https://fritzing.org/)
+* Project Management : [Notion](https://www.notion.so/)
+* Tea : [Lipton](https://www.lipton.com/fr/nos-thes.html)
